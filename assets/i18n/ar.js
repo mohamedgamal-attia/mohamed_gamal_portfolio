@@ -48,6 +48,7 @@ window.MG_I18N.ar = {
   'hero.cue': 'الأعمال المختارة',
   'hero.proof.experience': 'سنوات الخبرة',
   'hero.proof.experienceV': '+4 سنوات',
+  'rd.more': 'عرض الأدوار السابقة',
   'hero.proof.versions': 'إصدارات Odoo',
   'hero.proof.versionsV': '14 – 20',
   'hero.proof.delivery': 'مجالات التنفيذ',

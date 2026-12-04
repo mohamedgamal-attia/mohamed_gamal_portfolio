@@ -44,6 +44,7 @@ window.MG_I18N.en = {
   'hero.cue': 'Selected work',
   'hero.proof.experience': 'Experience',
   'hero.proof.experienceV': '4+ years',
+  'rd.more': 'Show earlier roles',
   'hero.proof.versions': 'Odoo versions',
   'hero.proof.versionsV': '14 – 20',
   'hero.proof.delivery': 'Delivery',
