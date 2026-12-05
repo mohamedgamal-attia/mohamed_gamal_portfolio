@@ -28,6 +28,7 @@ window.MG_I18N.en = {
   'nav.services': 'Services',
   'nav.experience': 'Experience',
   'nav.contact': 'Contact',
+  'nav.social': 'Social Links',
   'nav.cv': 'CV',
   'nav.tagline': 'Software & ERP Engineering',
   'cta.startProject': 'Start a Project',
