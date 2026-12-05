@@ -1,0 +1,150 @@
+// Add verified public video URLs to episodes as they are released.
+window.MG_ODOO_SERIES = {
+  "series": "Odoo From Zero to Hero",
+  "stages": [
+    {
+      "id": 1,
+      "en": "ERP & Odoo Fundamentals",
+      "ar": "أساسيات ERP و Odoo",
+      "count": 10
+    },
+    {
+      "id": 2,
+      "en": "CRM & Sales",
+      "ar": "العملاء والمبيعات",
+      "count": 10
+    },
+    {
+      "id": 3,
+      "en": "Purchase",
+      "ar": "المشتريات",
+      "count": 8
+    },
+    {
+      "id": 4,
+      "en": "Inventory",
+      "ar": "المخزون والمستودعات",
+      "count": 12
+    },
+    {
+      "id": 5,
+      "en": "Accounting",
+      "ar": "المحاسبة والمالية",
+      "count": 15
+    },
+    {
+      "id": 6,
+      "en": "Manufacturing",
+      "ar": "التصنيع",
+      "count": 10
+    },
+    {
+      "id": 7,
+      "en": "HR & Payroll",
+      "ar": "الموارد البشرية والمرتبات",
+      "count": 10
+    },
+    {
+      "id": 8,
+      "en": "Website, E-commerce & POS",
+      "ar": "الموقع والتجارة الإلكترونية ونقاط البيع",
+      "count": 8
+    },
+    {
+      "id": 9,
+      "en": "Projects, Helpdesk & Services",
+      "ar": "المشاريع والدعم والخدمات",
+      "count": 7
+    },
+    {
+      "id": 10,
+      "en": "Customization, Automation & Integration",
+      "ar": "التخصيص والأتمتة والتكامل",
+      "count": 10
+    }
+  ],
+  "episodes": [
+    {
+      "id": 1,
+      "stage": 1,
+      "en": "What is ERP?",
+      "ar": "يعني إيه ERP؟",
+      "status": "published",
+      "links": {
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7715923062796848436"
+      }
+    },
+    {
+      "id": 2,
+      "stage": 1,
+      "en": "What is Odoo?",
+      "ar": "يعني إيه Odoo؟",
+      "status": "upcoming",
+      "links": {}
+    },
+    {
+      "id": 3,
+      "stage": 1,
+      "en": "What is Open Source?",
+      "ar": "يعني إيه Open Source؟",
+      "status": "upcoming",
+      "links": {}
+    },
+    {
+      "id": 4,
+      "stage": 1,
+      "en": "Community vs Enterprise",
+      "ar": "Community أم Enterprise؟",
+      "status": "upcoming",
+      "links": {}
+    },
+    {
+      "id": 5,
+      "stage": 1,
+      "en": "Odoo Versions",
+      "ar": "إصدارات Odoo",
+      "status": "upcoming",
+      "links": {}
+    },
+    {
+      "id": 6,
+      "stage": 1,
+      "en": "Odoo Hosting",
+      "ar": "استضافة Odoo",
+      "status": "upcoming",
+      "links": {}
+    },
+    {
+      "id": 7,
+      "stage": 1,
+      "en": "Apps and Modules",
+      "ar": "التطبيقات والوحدات",
+      "status": "upcoming",
+      "links": {}
+    },
+    {
+      "id": 8,
+      "stage": 1,
+      "en": "Business Workflow",
+      "ar": "دورة العمل",
+      "status": "upcoming",
+      "links": {}
+    },
+    {
+      "id": 9,
+      "stage": 1,
+      "en": "Access Rights",
+      "ar": "صلاحيات الوصول",
+      "status": "upcoming",
+      "links": {}
+    },
+    {
+      "id": 10,
+      "stage": 1,
+      "en": "Implementation",
+      "ar": "تنفيذ Odoo",
+      "status": "upcoming",
+      "links": {}
+    }
+  ]
+};
