@@ -71,7 +71,8 @@ window.MG_ODOO_SERIES = {
       "ar": "يعني إيه ERP؟",
       "status": "published",
       "links": {
-        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7715923062796848436"
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7715923062796848436",
+        "youtube": "https://www.youtube.com/watch?v=wzRc8Z-OPCU"
       }
     },
     {
