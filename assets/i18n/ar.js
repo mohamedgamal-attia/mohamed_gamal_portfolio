@@ -32,6 +32,7 @@ window.MG_I18N.ar = {
   'nav.services': 'الخدمات',
   'nav.experience': 'الخبرة',
   'nav.contact': 'تواصل',
+  'nav.social': 'روابط التواصل',
   'nav.cv': 'السيرة الذاتية',
   'nav.tagline': 'هندسة البرمجيات وأنظمة ERP',
   'cta.startProject': 'ابدأ مشروعك',
