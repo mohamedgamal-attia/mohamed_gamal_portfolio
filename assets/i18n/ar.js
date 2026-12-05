@@ -33,6 +33,7 @@ window.MG_I18N.ar = {
   'nav.experience': 'الخبرة',
   'nav.contact': 'تواصل',
   'nav.social': 'روابط التواصل',
+  'nav.learn': 'تعلم Odoo',
   'nav.cv': 'السيرة الذاتية',
   'nav.tagline': 'هندسة البرمجيات وأنظمة ERP',
   'cta.startProject': 'ابدأ مشروعك',
