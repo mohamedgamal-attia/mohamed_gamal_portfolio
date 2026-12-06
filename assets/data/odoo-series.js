@@ -73,7 +73,7 @@ window.MG_ODOO_SERIES = {
       "links": {
         "youtube": "https://www.youtube.com/watch?v=wzRc8Z-OPCU",
         "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7715923062796848436",
-        "facebook": "https://www.facebook.com/share/r/1QzbESjGLL/",
+        "facebook": "https://www.facebook.com/reel/4631557737162812/",
         "instagram": "https://www.instagram.com/reel/DglYwyEBOAQ/"
       }
     },
@@ -84,7 +84,10 @@ window.MG_ODOO_SERIES = {
       "ar": "يعني إيه Odoo؟",
       "status": "published",
       "links": {
-        "youtube": "https://www.youtube.com/watch?v=y49jdzOZ_eQ"
+        "youtube": "https://www.youtube.com/watch?v=y49jdzOZ_eQ",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7715994819742584116",
+        "facebook": "https://www.facebook.com/reel/1537467154969395/",
+        "instagram": "https://www.instagram.com/reel/DgmZoy1FRp7/"
       }
     },
     {
@@ -94,7 +97,10 @@ window.MG_ODOO_SERIES = {
       "ar": "يعني إيه Open Source؟",
       "status": "published",
       "links": {
-        "youtube": "https://www.youtube.com/watch?v=I5ztvrsbd7s"
+        "youtube": "https://www.youtube.com/watch?v=I5ztvrsbd7s",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716002321775349044",
+        "facebook": "https://www.facebook.com/reel/1687877349404058/",
+        "instagram": "https://www.instagram.com/reel/DgnIJpcq09z/"
       }
     },
     {
@@ -104,7 +110,10 @@ window.MG_ODOO_SERIES = {
       "ar": "Community أم Enterprise؟",
       "status": "published",
       "links": {
-        "youtube": "https://www.youtube.com/watch?v=pg7yEb4h8A4"
+        "youtube": "https://www.youtube.com/watch?v=pg7yEb4h8A4",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716110483551653172",
+        "facebook": "https://www.facebook.com/reel/1463570935356777/",
+        "instagram": "https://www.instagram.com/reel/DgnlW0fxmp7/"
       }
     },
     {
@@ -114,7 +123,10 @@ window.MG_ODOO_SERIES = {
       "ar": "إصدارات Odoo",
       "status": "published",
       "links": {
-        "youtube": "https://www.youtube.com/watch?v=nDgPYh6atmY"
+        "youtube": "https://www.youtube.com/watch?v=nDgPYh6atmY",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716245428450168070",
+        "facebook": "https://www.facebook.com/reel/1663724191873335/",
+        "instagram": "https://www.instagram.com/reel/Dgnlc3OHys2/"
       }
     },
     {
@@ -124,7 +136,10 @@ window.MG_ODOO_SERIES = {
       "ar": "استضافة Odoo",
       "status": "published",
       "links": {
-        "youtube": "https://www.youtube.com/watch?v=LlqYDVVYugs"
+        "youtube": "https://www.youtube.com/watch?v=LlqYDVVYugs",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716262782181592326",
+        "facebook": "https://www.facebook.com/reel/2076176523093614/",
+        "instagram": "https://www.instagram.com/reel/Dgnli_DvbS0/"
       }
     },
     {
