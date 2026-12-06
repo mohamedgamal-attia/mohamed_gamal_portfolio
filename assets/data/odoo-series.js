@@ -82,40 +82,50 @@ window.MG_ODOO_SERIES = {
       "stage": 1,
       "en": "What is Odoo?",
       "ar": "يعني إيه Odoo؟",
-      "status": "upcoming",
-      "links": {}
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=y49jdzOZ_eQ"
+      }
     },
     {
       "id": 3,
       "stage": 1,
       "en": "What is Open Source?",
       "ar": "يعني إيه Open Source؟",
-      "status": "upcoming",
-      "links": {}
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=I5ztvrsbd7s"
+      }
     },
     {
       "id": 4,
       "stage": 1,
       "en": "Community vs Enterprise",
       "ar": "Community أم Enterprise؟",
-      "status": "upcoming",
-      "links": {}
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=pg7yEb4h8A4"
+      }
     },
     {
       "id": 5,
       "stage": 1,
       "en": "Odoo Versions",
       "ar": "إصدارات Odoo",
-      "status": "upcoming",
-      "links": {}
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=nDgPYh6atmY"
+      }
     },
     {
       "id": 6,
       "stage": 1,
       "en": "Odoo Hosting",
       "ar": "استضافة Odoo",
-      "status": "upcoming",
-      "links": {}
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=LlqYDVVYugs"
+      }
     },
     {
       "id": 7,
