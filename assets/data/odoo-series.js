@@ -147,32 +147,52 @@ window.MG_ODOO_SERIES = {
       "stage": 1,
       "en": "Apps and Modules",
       "ar": "التطبيقات والوحدات",
-      "status": "upcoming",
-      "links": {}
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=3oaQdqyouSY",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716271928125705524",
+        "facebook": "https://www.facebook.com/reel/1154351704003916/",
+        "instagram": "https://www.instagram.com/reel/DgnpA7niwb6/"
+      }
     },
     {
       "id": 8,
       "stage": 1,
       "en": "Business Workflow",
       "ar": "دورة العمل",
-      "status": "upcoming",
-      "links": {}
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=phuhGL4ovcU",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716273084059143430",
+        "facebook": "https://www.facebook.com/reel/1705334761373298/",
+        "instagram": "https://www.instagram.com/reel/DgnpHt9tAk8/"
+      }
     },
     {
       "id": 9,
       "stage": 1,
       "en": "Access Rights",
       "ar": "صلاحيات الوصول",
-      "status": "upcoming",
-      "links": {}
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=Z4sJjOEEEAM",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716275667838536961",
+        "facebook": "https://www.facebook.com/reel/1124927450362851/",
+        "instagram": "https://www.instagram.com/reel/DgnpNnpBS9W/"
+      }
     },
     {
       "id": 10,
       "stage": 1,
       "en": "Implementation",
       "ar": "تنفيذ Odoo",
-      "status": "upcoming",
-      "links": {}
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=Cz9220ZPO2E",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716276247315107078",
+        "facebook": "https://www.facebook.com/reel/2997026390659529/",
+        "instagram": "https://www.instagram.com/reel/DgnpaFfyBDo/"
+      }
     }
   ]
 };
