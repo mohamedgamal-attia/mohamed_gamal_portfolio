@@ -1,4 +1,4 @@
-// Add verified public video URLs to episodes as they are released.
+// Public video URLs for published episodes and bonus recaps. New TikTok links matched by profile order and upload timestamps; individual captions were not accessible.
 window.MG_ODOO_SERIES = {
   "series": "Odoo From Zero to Hero",
   "stages": [
@@ -192,6 +192,99 @@ window.MG_ODOO_SERIES = {
         "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716276247315107078",
         "facebook": "https://www.facebook.com/reel/2997026390659529/",
         "instagram": "https://www.instagram.com/reel/DgnpaFfyBDo/"
+      }
+    },
+    {
+      "id": 11,
+      "stage": 2,
+      "en": "What is CRM?",
+      "ar": "يعني إيه CRM؟",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=Wb2icKlBVII",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716315639937322292",
+        "facebook": "https://www.facebook.com/reel/1182912197455833/",
+        "instagram": "https://www.instagram.com/reel/DgqUKrmJgFR/"
+      }
+    },
+    {
+      "id": 12,
+      "stage": 2,
+      "en": "Lead vs Opportunity",
+      "ar": "الفرق بين Lead و Opportunity",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=-7b04VR8VkQ",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716501877277379846",
+        "facebook": "https://www.facebook.com/reel/1172904141800681/",
+        "instagram": "https://www.instagram.com/reel/DgqUQBhPUjl/"
+      }
+    },
+    {
+      "id": 13,
+      "stage": 2,
+      "en": "Sales Pipeline",
+      "ar": "مراحل فرص البيع",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=2Wj8e6V2Kkw",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716662654772841780",
+        "facebook": "https://www.facebook.com/reel/1130829736486830/",
+        "instagram": "https://www.instagram.com/reel/DgqUTUshTk2/"
+      }
+    },
+    {
+      "id": 14,
+      "stage": 2,
+      "en": "Activities & Customer Follow-up",
+      "ar": "الأنشطة ومتابعة العملاء",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=JDSfm8KU-k0",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716686896004467986",
+        "facebook": "https://www.facebook.com/reel/1026807926493107/",
+        "instagram": "https://www.instagram.com/reel/DgsWsTnxySA/"
+      }
+    },
+    {
+      "id": 15,
+      "stage": 2,
+      "en": "Won & Lost Opportunities",
+      "ar": "الصفقات الناجحة والخاسرة",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=uw1tQcpOhfc",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716872967254199604",
+        "facebook": "https://www.facebook.com/reel/2072539880128031/",
+        "instagram": "https://www.instagram.com/reel/DgsWysDhUKh/"
+      }
+    },
+    {
+      "id": 16,
+      "stage": 2,
+      "en": "Sales Quotation",
+      "ar": "عروض أسعار المبيعات",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=FX01g3VacY4",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716957724491238708",
+        "facebook": "https://www.facebook.com/reel/29529652256663394/",
+        "instagram": "https://www.instagram.com/reel/DgsW3rnqfQI/"
+      }
+    }
+  ],
+  "recaps": [
+    {
+      "id": "stage-01-recap",
+      "stage": 1,
+      "en": "Stage 01 Recap — ERP & Odoo Fundamentals",
+      "ar": "ملخص المرحلة الأولى — أساسيات ERP و Odoo",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=2lOZBrshG5M",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716327851246570753",
+        "facebook": "https://www.facebook.com/reel/3331459853731704/",
+        "instagram": "https://www.instagram.com/reel/DgpHvcyu3Di/"
       }
     }
   ]
