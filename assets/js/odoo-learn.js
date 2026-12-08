@@ -18,7 +18,7 @@ function videoPlayer(ep){
 const id=youtubeId(ep.links&&ep.links.youtube);if(!id)return null;
 const box=node('div','learn-player');
 const button=node('button','learn-play');button.type='button';
-button.setAttribute('aria-label',t('Play episode ','شغّل الحلقة ')+ep.id+': '+ep[lang]);
+button.setAttribute('aria-label',(typeof ep.id==='number'?t('Play episode ','شغّل الحلقة ')+ep.id+': ':t('Play recap: ','شغّل الملخص: '))+ep[lang]);
 const img=node('img','learn-poster');img.alt='';img.width=480;img.height=360;img.loading='lazy';img.decoding='async';
 img.referrerPolicy='no-referrer';
 const sources=['hqdefault.jpg','mqdefault.jpg','0.jpg'];let attempt=0;
@@ -44,6 +44,14 @@ const summary=node('summary');summary.append(node('span','learn-num',String(s.id
 const title=node('span','learn-stage-name');title.append(node('strong',null,s[lang]),node('small',null,t('Episodes ','الحلقات ')+(offset+1)+'–'+(offset+s.count)+' · '+data.episodes.filter(e=>e.stage===s.id&&e.status==='published').length+'/'+s.count+' '+t('published','منشورة')));summary.append(title,node('span','learn-chevron','›'));details.append(summary);
 const lessons=node('div','learn-lessons');
 for(let i=1;i<=s.count;i++){const id=offset+i;const ep=data.episodes.find(e=>e.id===id&&e.stage===s.id);const row=node('div','learn-lesson');row.append(node('span','learn-lesson-num',String(id).padStart(3,'0')));const label=node('div','learn-lesson-name');label.append(node('strong',null,ep?ep[lang]:t('Episode '+id,'الحلقة '+id)),node('small',null,ep&&ep.status==='published'?t('Published','منشورة'):t('Coming soon','قريبًا')));row.append(label);const watch=node('div','learn-watch');if(ep&&ep.status==='published'){Object.keys(names).forEach(platform=>{const url=(ep.links||{})[platform];if(!names[platform]||!/^https:\/\//.test(url))return;const a=node('a',null);a.append(platformIcon(platform),document.createTextNode(names[platform]+' ↗'));a.href=url;a.target='_blank';a.rel='noopener noreferrer';watch.append(a);});if(!watch.children.length)watch.append(node('span','learn-upcoming',t('Links coming soon','الروابط قريبًا')))}else watch.append(node('span','learn-upcoming',t('Not released yet','لم تُنشر بعد')));row.append(watch);if(ep&&ep.status==='published'){const player=videoPlayer(ep);if(player)row.append(player);}lessons.append(row);}
+// Bonus recaps are not included in the numbered episode progress.
+(data.recaps||[]).filter(ep=>ep.stage===s.id&&ep.status==='published').forEach(ep=>{
+const row=node('div','learn-lesson');
+row.append(node('span','learn-lesson-num','★'));
+const label=node('div','learn-lesson-name');label.append(node('strong',null,ep[lang]),node('small',null,t('Bonus recap','ملخص إضافي')));row.append(label);
+const watch=node('div','learn-watch');Object.keys(names).forEach(platform=>{const url=(ep.links||{})[platform];if(!/^https:\/\//.test(url))return;const a=node('a',null);a.append(platformIcon(platform),document.createTextNode(names[platform]+' ↗'));a.href=url;a.target='_blank';a.rel='noopener noreferrer';watch.append(a);});row.append(watch);
+const player=videoPlayer(ep);if(player)row.append(player);lessons.append(row);
+});
 details.append(lessons);root.append(details);offset+=s.count;});
 }
 lang=lang==='ar'?'ar':'en';document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;try{localStorage.setItem('mg-lang',lang)}catch(e){}render()}));render();
