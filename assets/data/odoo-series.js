@@ -1,4 +1,4 @@
-// Public video URLs for published episodes and bonus recaps. New TikTok links matched by profile order and upload timestamps; individual captions were not accessible.
+// Public video URLs for published episodes and bonus recaps. EP17–26 and Stage 02 recap matched to public titles and TikTok analytics; older links retained.
 window.MG_ODOO_SERIES = {
   "series": "Odoo From Zero to Hero",
   "stages": [
@@ -271,6 +271,136 @@ window.MG_ODOO_SERIES = {
         "facebook": "https://www.facebook.com/reel/29529652256663394/",
         "instagram": "https://www.instagram.com/reel/DgsW3rnqfQI/"
       }
+    },
+    {
+      "id": 17,
+      "stage": 2,
+      "en": "Pricelists",
+      "ar": "قوائم الأسعار",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=LPkjAzoarVs",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7717058440861994241",
+        "facebook": "https://www.facebook.com/reel/1179761228104835/",
+        "instagram": "https://www.instagram.com/reel/Dg8LH8Gv0xo/"
+      }
+    },
+    {
+      "id": 18,
+      "stage": 2,
+      "en": "Quotation vs Sales Order",
+      "ar": "الفرق بين عرض السعر وأمر البيع",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=tb40YqVa5N0",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7717244542335978804",
+        "facebook": "https://www.facebook.com/reel/1076473395467420/",
+        "instagram": "https://www.instagram.com/reel/Dg8LMI0hQ0s/"
+      }
+    },
+    {
+      "id": 19,
+      "stage": 2,
+      "en": "Invoicing Policy",
+      "ar": "سياسة الفوترة",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=TeLuW0za3SY",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7717429903125220660",
+        "facebook": "https://www.facebook.com/reel/1841002470498082/",
+        "instagram": "https://www.instagram.com/reel/Dg8LQu-vsyz/"
+      }
+    },
+    {
+      "id": 20,
+      "stage": 2,
+      "en": "Sales Reporting",
+      "ar": "تقارير المبيعات",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=fyuHOCFkuss",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7717615497214299400",
+        "facebook": "https://www.facebook.com/reel/1169957922089133/",
+        "instagram": "https://www.instagram.com/reel/Dg8LTy0SyCm/"
+      }
+    },
+    {
+      "id": 21,
+      "stage": 3,
+      "en": "Introduction to Purchase",
+      "ar": "مقدمة في المشتريات",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=KZSfwQrh1yU",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7718196166688640308",
+        "facebook": "https://www.facebook.com/reel/1822551019033293/",
+        "instagram": "https://www.instagram.com/reel/Dg8LnVUhpnD/"
+      }
+    },
+    {
+      "id": 22,
+      "stage": 3,
+      "en": "Vendors & Pricelists",
+      "ar": "الموردون وقوائم الأسعار",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=rxxE45iKT-Y",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7718363200973999361",
+        "facebook": "https://www.facebook.com/reel/1086948121070804/",
+        "instagram": "https://www.instagram.com/reel/Dg8Lr1zINuG/"
+      }
+    },
+    {
+      "id": 23,
+      "stage": 3,
+      "en": "Request for Quotation (RFQ)",
+      "ar": "طلب عرض سعر",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=Ls2FYCoLVLM",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7718548294959467828",
+        "facebook": "https://www.facebook.com/reel/1480988353416064/",
+        "instagram": "https://www.instagram.com/reel/Dg8LvDhvGCr/"
+      }
+    },
+    {
+      "id": 24,
+      "stage": 3,
+      "en": "Alternative RFQs",
+      "ar": "مقارنة عروض أسعار الموردين",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=642kyghOfCs",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7718734321829334324",
+        "facebook": "https://www.facebook.com/reel/1691896222317583/",
+        "instagram": "https://www.instagram.com/reel/Dg8LyZ5MYNp/"
+      }
+    },
+    {
+      "id": 25,
+      "stage": 3,
+      "en": "Purchase Order",
+      "ar": "أمر الشراء",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=Fec_f2pnk9I",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7718919526963825972",
+        "facebook": "https://www.facebook.com/reel/1801562261142442/",
+        "instagram": "https://www.instagram.com/reel/Dg8L1OahqUw/"
+      }
+    },
+    {
+      "id": 26,
+      "stage": 3,
+      "en": "Receipt & Backorder",
+      "ar": "استلام البضاعة والطلبات المتبقية",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=tkVe5ygEG64",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7719105126094408966",
+        "facebook": "https://www.facebook.com/reel/29858442367126920/",
+        "instagram": "https://www.instagram.com/reel/Dg8L4yoKJoV/"
+      }
     }
   ],
   "recaps": [
@@ -285,6 +415,19 @@ window.MG_ODOO_SERIES = {
         "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7716327851246570753",
         "facebook": "https://www.facebook.com/reel/3331459853731704/",
         "instagram": "https://www.instagram.com/reel/DgpHvcyu3Di/"
+      }
+    },
+    {
+      "id": "stage-02-recap",
+      "stage": 2,
+      "en": "Stage 02 Recap — CRM & Sales",
+      "ar": "ملخص المرحلة الثانية — العملاء والمبيعات",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=UOG8_lkYv_E",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7717806178478116097",
+        "facebook": "https://www.facebook.com/reel/3543888225790797/",
+        "instagram": "https://www.instagram.com/reel/Dg8LXLIBq5O/"
       }
     }
   ]
