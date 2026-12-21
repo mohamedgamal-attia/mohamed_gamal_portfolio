@@ -1,4 +1,4 @@
-// Public video URLs for published episodes and bonus recaps. EP17–26 and Stage 02 recap matched to public titles and TikTok analytics; older links retained.
+// Public video URLs for published episodes and bonus recaps. EP27–39 matched to public titles across all four platforms; previous episode and recap links retained.
 window.MG_ODOO_SERIES = {
   "series": "Odoo From Zero to Hero",
   "stages": [
@@ -400,6 +400,175 @@ window.MG_ODOO_SERIES = {
         "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7719105126094408966",
         "facebook": "https://www.facebook.com/reel/29858442367126920/",
         "instagram": "https://www.instagram.com/reel/Dg8L4yoKJoV/"
+      }
+    },
+    {
+      "id": 27,
+      "stage": 3,
+      "en": "Vendor Bill",
+      "ar": "فاتورة المورد ومطابقتها مع أمر الشراء",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=_6oy8UJS0us",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7719290603816717620",
+        "facebook": "https://www.facebook.com/reel/1187745763796433/",
+        "instagram": "https://www.instagram.com/reel/DhM7AeUIuBV/"
+      }
+    },
+    {
+      "id": 28,
+      "stage": 3,
+      "en": "Purchase Analysis",
+      "ar": "تحليل المشتريات",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=Ltg1jcxeo4Q",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7719476310136851719",
+        "facebook": "https://www.facebook.com/reel/1902598557585882/",
+        "instagram": "https://www.instagram.com/reel/DhM7GNphHY9/"
+      }
+    },
+    {
+      "id": 29,
+      "stage": 4,
+      "en": "Introduction to Inventory",
+      "ar": "مقدمة في إدارة المخزون",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=PJFagZD17z0",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7719661712026176769",
+        "facebook": "https://www.facebook.com/reel/1802715384133157/",
+        "instagram": "https://www.instagram.com/reel/DhM7YAUqJiN/"
+      }
+    },
+    {
+      "id": 30,
+      "stage": 4,
+      "en": "Warehouse vs Location",
+      "ar": "الفرق بين المستودع والموقع التخزيني",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=xzBTZZHkSGM",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7719847431025790260",
+        "facebook": "https://www.facebook.com/reel/2300314897360533/",
+        "instagram": "https://www.instagram.com/reel/DhM7b4bhKae/"
+      }
+    },
+    {
+      "id": 31,
+      "stage": 4,
+      "en": "Product Inventory Tracking",
+      "ar": "المنتجات وتتبع المخزون",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=fJhu4jV3PBk",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7720032677298048263",
+        "facebook": "https://www.facebook.com/reel/1647230856731152/",
+        "instagram": "https://www.instagram.com/reel/DhM7fmGBxWy/"
+      }
+    },
+    {
+      "id": 32,
+      "stage": 4,
+      "en": "On Hand vs Forecasted",
+      "ar": "الرصيد الفعلي والمتوقع",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=yZdNFiz_Q94",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7720218316656168210",
+        "facebook": "https://www.facebook.com/reel/1009737268484078/",
+        "instagram": "https://www.instagram.com/reel/DhM7j2stmmz/"
+      }
+    },
+    {
+      "id": 33,
+      "stage": 4,
+      "en": "Receipts & Backorders",
+      "ar": "الاستلام الجزئي والطلبات المتبقية",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=RL9jc4TY8e8",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7720403903824547073",
+        "facebook": "https://www.facebook.com/reel/1489469976657321/",
+        "instagram": "https://www.instagram.com/reel/DhM7ngHCoBP/"
+      }
+    },
+    {
+      "id": 34,
+      "stage": 4,
+      "en": "Delivery & Reservation",
+      "ar": "التسليم وحجز المخزون",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=YINT5s0Kcrk",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7720589377155419399",
+        "facebook": "https://www.facebook.com/reel/2340762896712861/",
+        "instagram": "https://www.instagram.com/reel/DhM7qgyR-4X/"
+      }
+    },
+    {
+      "id": 35,
+      "stage": 4,
+      "en": "Internal Transfers",
+      "ar": "التحويلات الداخلية",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=XEzNk3TEaEY",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7720774936515693825",
+        "facebook": "https://www.facebook.com/reel/1170261409050550/",
+        "instagram": "https://www.instagram.com/reel/DhM7tzFKoEw/"
+      }
+    },
+    {
+      "id": 36,
+      "stage": 4,
+      "en": "Lots & Serial Numbers",
+      "ar": "التتبع بالدفعات والأرقام التسلسلية",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=zbkzxA0ZmcU",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7720960451428797748",
+        "facebook": "https://www.facebook.com/reel/1179175907830225/",
+        "instagram": "https://www.instagram.com/reel/DhM7xVtqi2R/"
+      }
+    },
+    {
+      "id": 37,
+      "stage": 4,
+      "en": "Inventory Adjustments",
+      "ar": "الجرد وتسويات المخزون",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=4NioQl7clYw",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7721141860625911092",
+        "facebook": "https://www.facebook.com/reel/1650844446791793/",
+        "instagram": "https://www.instagram.com/reel/DhM70ysojxb/"
+      }
+    },
+    {
+      "id": 38,
+      "stage": 4,
+      "en": "Routes & Multi-step Operations",
+      "ar": "مسارات المخزون والعمليات متعددة الخطوات",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=WUlyHGdiyQk",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7721331842787429684",
+        "facebook": "https://www.facebook.com/reel/1428292469134032/",
+        "instagram": "https://www.instagram.com/reel/DhM74jTCeOj/"
+      }
+    },
+    {
+      "id": 39,
+      "stage": 4,
+      "en": "Reordering Rules",
+      "ar": "قواعد إعادة الطلب والتوريد",
+      "status": "published",
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=exL7CEyK0jc",
+        "tiktok": "https://www.tiktok.com/@mohammedgamal4650/video/7721517582334971188",
+        "facebook": "https://www.facebook.com/reel/1484655080460394/",
+        "instagram": "https://www.instagram.com/reel/DhM79zbhPE-/"
       }
     }
   ],
